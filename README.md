@@ -2,7 +2,7 @@
 
 <h2>👨‍💻 My Projects:</h2>
 
-- <b>Azure / Cloud Projects</b>
+- <b>Azure Projects</b>
   - [Hosting a Static Website on Azure Blob Storage](https://github.com/AuvyDumas/azure-static-website-lab)
   
   - [Creating a Live SOC / HoneyNet in Azure](https://github.com/AuvyuanDumas/Azure-SOC)
