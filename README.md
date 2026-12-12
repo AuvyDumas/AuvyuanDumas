@@ -4,6 +4,8 @@
 
 - <b>Azure Projects</b>
   - [Hosting a Static Website on Azure Blob Storage](https://github.com/AuvyDumas/azure-static-website-lab)
+
+  - [Building a Secure 2-Tier Web Application in Azure](https://github.com/AuvyDumas/azure-2-tier-web-app-lab)
   
   - [Creating a Live SOC / HoneyNet in Azure](https://github.com/AuvyuanDumas/Azure-SOC)
    
